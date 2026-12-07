@@ -1,7 +1,11 @@
 # Образы Windows
 
-- **[UUP dump](https://uupdump.net/)** — оригинальный образ Windows с серверов обновлений Microsoft
 - **[Massgrave](https://massgrave.dev/genuine-installation-media)** — оригинальные образы Windows и Office с серверов Microsoft
+- **[UUP dump](https://uupdump.net/)** — оригинальный образ Windows с серверов обновлений Microsoft
+
+## Massgrave
+
+[massgrave.dev](https://massgrave.dev/genuine-installation-media) — оригинальные образы Windows и Office с серверов Microsoft. Тот же Massgrave, что в разделе [Активация](../Windows-Setup/Activation).
 
 ## UUP dump
 
@@ -16,7 +20,3 @@
 3. Галочку **Include updates** не снимать: без неё соберётся базовая версия, а не выбранная.
 4. **Create download package** → распаковать ZIP в пустую папку → запустить `uup_download_windows.cmd` от администратора.
 5. Рядом появится `.ISO`.
-
-## Massgrave
-
-[massgrave.dev](https://massgrave.dev/genuine-installation-media) — оригинальные образы Windows и Office с серверов Microsoft. Тот же Massgrave, что в разделе [Активация](../Windows-Setup/Activation).
