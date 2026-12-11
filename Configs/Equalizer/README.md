@@ -5,10 +5,6 @@
 - **[Equalizer APO](https://sourceforge.net/projects/equalizerapo/)** — при установке отметить устройство вывода, потом перезагрузиться
 - **[Peace](https://sourceforge.net/projects/peace-equalizer-apo-extension/)** — ставится после APO
 
-## Пресет
-
-Peace → `Import` → `.peace` из репозитория → `Save` → `Done`.
-
 ## Пресет 1
 
 <img src="preset-1.png" width="480">
