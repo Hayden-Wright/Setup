@@ -1,13 +1,21 @@
 # Образы Windows
 
-- **[Massgrave](https://massgrave.dev/genuine-installation-media)** — оригинальные образы Windows и Office с серверов Microsoft
-- **[UUP dump](https://uupdump.net/)** — оригинальный образ Windows с серверов обновлений Microsoft
+Только оригинальные файлы Microsoft: без сборок, репаков и торрентов.
 
-## Massgrave
+| Источник | Что даёт |
+|---|---|
+| [Massgrave](https://massgrave.dev/genuine-installation-media) | Windows и Office с серверов Microsoft |
+| [UUP dump](https://uupdump.net/) | Windows, ISO из файлов обновлений |
+
+## <img src="https://www.google.com/s2/favicons?domain=massgrave.dev&sz=64" width="22"> Massgrave
+
+<img src="massgrave-card.jpg" width="100%" alt="Massgrave">
 
 [massgrave.dev](https://massgrave.dev/genuine-installation-media) — оригинальные образы Windows и Office с серверов Microsoft. Тот же Massgrave, что в разделе [Активация](../Windows-Setup/Activation).
 
-## UUP dump
+## <img src="https://www.google.com/s2/favicons?domain=uupdump.net&sz=64" width="22"> UUP dump
+
+<img src="uup-cover.jpg" width="100%" alt="UUP dump">
 
 Собирает ISO из файлов обновлений Microsoft. Файлы оригинальные — в отличие от сборок с торрентов.
 
