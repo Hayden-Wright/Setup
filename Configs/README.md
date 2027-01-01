@@ -12,7 +12,3 @@
 ### Игры
 
 - <img src="https://www.google.com/s2/favicons?domain=assettocorsa.net&sz=64" width="16"> **[Assetto Corsa](Assetto-Corsa)** — графика CDImagine, камера KirbyCam, HUD без часов и стрелок
-
-### Агент
-
-- <img src="Agents/deploy-tan.png" width="16"> **[MCP/Skills etc](Agents)** — конфиг OpenCode: MCP-серверы, субагенты, команды, плагин
