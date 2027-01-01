@@ -3,7 +3,6 @@
 ## Программы
 
 - <img src="https://www.google.com/s2/favicons?domain=boosterx.org&sz=64" width="16"> **[BoosterX](https://boosterx.org/)**
-- <img src="https://www.google.com/s2/favicons?domain=winhance.net&sz=64" width="16"> **[Winhance](https://winhance.net/)**
 
 ## Гайды
 
