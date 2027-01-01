@@ -1,3 +1,5 @@
+# InputSwitch
+
 Убирает всплывающее окно переключения раскладки.
 
 [![Скачать](https://img.shields.io/badge/Скачать-InputSwitch.zip-blue?style=for-the-badge&logo=github)](https://github.com/Hayden-Wright/Setup/raw/main/Windows-Setup/InputSwitch/InputSwitch.zip)

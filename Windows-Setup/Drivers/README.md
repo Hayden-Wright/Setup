@@ -1,3 +1,5 @@
+# Драйверы
+
 ## Видеокарта
 
 - <img src="https://www.google.com/s2/favicons?domain=amd.com&sz=64" width="16"> **[AMD](https://www.amd.com/en/support/download/drivers.html)**
@@ -18,7 +20,7 @@
 ## Сеть
 
 - <img src="https://www.google.com/s2/favicons?domain=intel.com&sz=64" width="16"> **[Intel Ethernet](https://www.intel.com/content/www/us/en/download/15084/intel-ethernet-adapter-complete-driver-pack.html)**
-- <img src="https://www.google.com/s2/favicons?domain=www.realtek.com&sz=64" width="16"> **[Realtek](https://www.realtek.com/Download/List?cate_id=584)**
+- <img src="https://www.google.com/s2/favicons?domain=realtek.com&sz=64" width="16"> **[Realtek](https://www.realtek.com/Download/List?cate_id=584)**
 
 ## Удаление
 

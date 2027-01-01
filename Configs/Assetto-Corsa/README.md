@@ -1,9 +1,11 @@
+# Assetto Corsa
+
 | Сайт | Что |
 |---|---|
 | **[AssettoLab](https://assettolab.ru/)** | CSP, Pure, apps, graphics |
 | **[Mods Palace](https://modspalace.carcitysharing.workers.dev/assetto-corsa/mods)** | apps, graphics (много платных плагинов) |
 
-## <img src="Content-Manager/icon.png" width="22"> Content Manager
+## 🧩 Content Manager
 
 <table>
 <tr><td>CSP</td><td><a href="https://acstuff.ru/s/PAO3"><b>Пресет</b></a></td></tr>
@@ -13,9 +15,9 @@
 
 ## 🖼 Графика — CDImagine
 
-<img src="Graphics/demo-1.png" width="100%">
+<img src="Graphics/demo-1.jpg" width="100%">
 
-<img src="Graphics/demo-2.png" width="100%">
+<img src="Graphics/demo-2.jpg" width="100%">
 
 ### Настройка CDImagine ppfilter
 
@@ -36,7 +38,7 @@
 
 Конфиг — 85 FOV, NoShaking.
 
-<img src="KirbyCam/demo.png" width="720">
+<img src="KirbyCam/demo.jpg" width="720">
 
 Заменить `camera.lua`:
 
@@ -47,7 +49,7 @@
 Готовый файл — [`KirbyCam/camera.lua`](KirbyCam/camera.lua). В нём
 `OPT_baseFOV = 85`, `OPT_dynamicFOV = false`.
 
-## <img src="Gamepad-Assist/icon.png" width="22"> Advanced Gamepad Assist
+## 🎮 Advanced Gamepad Assist
 
 **[Скачать](https://github.com/adam10603/AC-Advanced-Gamepad-Assist/releases)**
 

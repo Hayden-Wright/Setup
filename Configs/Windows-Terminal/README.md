@@ -1,7 +1,9 @@
+# Windows Terminal
+
 Тема Catppuccin Mocha, шрифт JetBrainsMono Nerd Font, прозрачность 80%,
 при запуске — Fastfetch с ASCII-артом.
 
-![](screenshot.png)
+![](screenshot.jpg)
 
 ## Установка одной командой
 
@@ -152,7 +154,7 @@ cd "путь\к\Setup\Configs\Windows-Terminal"
 | `Fastfetch/ascii.txt` | ASCII-арт слева |
 | `Fastfetch/profile.ps1` | блок для профиля PowerShell |
 | `install.ps1` | установщик |
-| `screenshot.png` | как это выглядит |
+| `screenshot.jpg` | как это выглядит |
 
 Конфиг Fastfetch и профиль взяты из
 [Ultimate-Win11-Setup](https://github.com/SleepyCatHey/Ultimate-Win11-Setup)

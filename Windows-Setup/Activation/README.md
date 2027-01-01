@@ -1,3 +1,5 @@
+# Активация
+
 ## Microsoft Activation Scripts (MAS)
 
 [massgrave.dev](https://massgrave.dev/) — открытый активатор Windows и Office: HWID, Ohook, TSforge, Online KMS.

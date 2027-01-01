@@ -16,7 +16,7 @@
 
 ## Что внутри
 
-<img src="deploy-tan.png" width="140" align="right" alt="деплой-тян — маскот deploychan">
+<img src="deploy-tan.jpg" width="140" align="right" alt="деплой-тян — маскот deploychan">
 
 | MCP | Что даёт |
 |---|---|
