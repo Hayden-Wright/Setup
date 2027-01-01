@@ -19,19 +19,6 @@
 
 <img src="Graphics/demo-2.jpg" width="100%">
 
-### Настройка CDImagine ppfilter
-
-<table>
-<tr>
-<td><img src="Graphics/settings-light-1.jpg" width="420"></td>
-<td><img src="Graphics/settings-light-2.jpg" width="420"></td>
-</tr>
-<tr>
-<td><img src="Graphics/settings-clouds.jpg" width="420"></td>
-<td><img src="Graphics/settings-glare.jpg" width="420"></td>
-</tr>
-</table>
-
 ## 🎥 Chase Camera — KirbyCam
 
 **[KirbyCam — Chaser Cam for Custom Shaders Patch](https://www.overtake.gg/downloads/kirbycam-chaser-cam-for-custom-shaders-patch.45987/)**
