@@ -6,4 +6,19 @@
 
 Распаковать и положить содержимое `opencode-share\opencode\` в `%USERPROFILE%\.config\opencode\`.
 
-Свой ключ TokenHarbor вписать в `tokenharbor-keys.txt`: по одному на строку, без `#`.
+Ключ TokenHarbor вписать в `tokenharbor-keys.txt` — по одному на строку, без `#`.
+
+## Что внутри
+
+<img src="deploy-tan.png" width="140" align="right" alt="деплой-тян — маскот deploychan">
+
+| MCP | Что даёт |
+|---|---|
+| [deploychan](https://mcp.deploychan.webcam) | каталог знаний и готовых скиллов |
+| [context7](https://context7.com) | документация библиотек и API |
+
+Оба уже прописаны в `opencode.json`, без ключей и логина.
+
+`AGENTS.md` — правила работы агента: язык, честность, гейты от опроса до приёмки, git.
+
+<br clear="right">
