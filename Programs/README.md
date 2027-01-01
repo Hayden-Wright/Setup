@@ -1,6 +1,5 @@
 ## Система
 
-- <img src="https://www.google.com/s2/favicons?domain=bcuninstaller.com&sz=64" width="16"> **[BCUninstaller](https://www.bcuninstaller.com/)** — удаление программ пачкой, вместе с остатками
 - <img src="https://raw.githubusercontent.com/Hayden-Wright/browser-backup-tool/main/build/icon.png" width="16"> **[BrowserBackup](https://github.com/Hayden-Wright/browser-backup-tool/releases/latest)** — бэкап и восстановление профилей браузеров
 
 ## Файлы
