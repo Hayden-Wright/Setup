@@ -1,24 +1,13 @@
-Пресеты для Peace. В конце цепочки — лимитер LoudMax.
+Пресет для Peace. В конце цепочки — лимитер LoudMax.
 
 ## Поставить
 
 - **[Equalizer APO](https://sourceforge.net/projects/equalizerapo/)** — при установке отметить устройство вывода, потом перезагрузиться
 - **[Peace](https://sourceforge.net/projects/peace-equalizer-apo-extension/)** — ставится после APO
 
-## Пресет 1
+## Пресет
 
-<img src="preset-1.png" width="480">
-
-| Частота | Тип | Gain | Q |
-|---|---|---|---|
-| 100 Hz | low shelf | −12 dB | 1.41 |
-| 315 Hz | peak | +6 dB | 3 |
-| 6300 Hz | peak | +6 dB | 3 |
-| 10000 Hz | high shelf | +5 dB | 1.41 |
-
-## Пресет 2
-
-<img src="preset-2.jpg" width="480">
+<img src="preset.jpg" width="480">
 
 | Частота | Тип | Gain | Q |
 |---|---|---|---|
