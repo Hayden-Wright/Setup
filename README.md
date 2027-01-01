@@ -1,6 +1,6 @@
 | Раздел | Что внутри |
 |---|---|
-| 💿 [Образы Windows](Windows-Images) | оригинальные ISO с серверов Microsoft |
+| 💿 [Образы Windows](Windows-Images) | оригинальные ISO |
 | 🪟 [Настройка Windows](Windows-Setup) | активация, драйверы, раскладка, оптимизация |
 | 📦 [Программы](Programs) | подборка программ со ссылками и иконками |
 | ⚙️ [Конфиги](Configs) | терминал, Sublime Text, Assetto Corsa, эквалайзер, агенты |
