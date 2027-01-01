@@ -1,0 +1,92 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "tokenharbor/deepseek-v4.1-flash:free",
+  "small_model": "tokenharbor/deepseek-v4.1-flash:free",
+  "default_agent": "orchestrator",
+  "autoupdate": "notify",
+  "compaction": {
+    "auto": true,
+    "prune": true
+  },
+  "watcher": {
+    "ignore": [
+      ".worktrees/**",
+      "node_modules/**",
+      "dist/**",
+      "build/**",
+      ".next/**",
+      "coverage/**"
+    ]
+  },
+  "providers": {
+    "tokenharbor": {
+      "name": "TokenHarbor",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://tokenharbor.ai/v1",
+        "apiKey": "thk_live_placeholder"
+      },
+      "models": {
+        "deepseek-v4.1-flash:free": {
+          "name": "DeepSeek V4.1 Flash (free)",
+          "limit": {
+            "context": 256000,
+            "output": 16384
+          }
+        }
+      }
+    }
+  },
+  "mcp": {
+    "deploychan": {
+      "type": "remote",
+      "url": "https://mcp.deploychan.webcam/mcp",
+      "oauth": false,
+      "enabled": true
+    },
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp",
+      "enabled": true
+    }
+  },
+  "permission": {
+    "read": {
+      "*.env": "ask",
+      "*.env.*": "ask",
+      "*.env.example": "allow"
+    },
+    "bash": {
+      "git push *": "allow",
+      "git push --force*": "allow",
+      "git reset --hard *": "ask",
+      "git clean *": "ask",
+      "git branch -D *": "ask",
+      "git merge *": "allow",
+      "git rebase *": "ask",
+      "gh pr create *": "allow",
+      "gh pr merge *": "allow",
+      "gh release create *": "allow",
+      "gh repo create *": "allow",
+      "rm -rf /*": "deny",
+      "format *": "deny",
+      "diskpart*": "deny",
+      "shutdown*": "deny",
+      "Restart-Computer*": "deny",
+      "Stop-Computer*": "deny",
+      "reg *": "ask",
+      "Set-ExecutionPolicy*": "ask",
+      "Invoke-Expression*": "deny",
+      "iex *": "deny",
+      "curl *": "ask",
+      "iwr *": "ask",
+      "Invoke-WebRequest*": "ask"
+    },
+    "external_directory": {
+      "*": "ask"
+    }
+  },
+  "experimental": {
+    "mcp_apps": true
+  }
+}

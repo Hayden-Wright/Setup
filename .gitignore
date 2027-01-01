@@ -4,6 +4,7 @@
 *.pem
 id_rsa*
 secrets/
+tokenharbor-keys.txt
 
 # Мусор Windows
 Thumbs.db

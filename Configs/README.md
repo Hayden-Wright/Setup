@@ -15,4 +15,4 @@
 
 ### Агент
 
-- <img src="Agents/deploy-tan.png" width="16"> **[MCP/Skills etc](Agents)** — MCP-серверы и правила агента
+- <img src="Agents/deploy-tan.png" width="16"> **[MCP/Skills etc](Agents)** — конфиг OpenCode: MCP-серверы, субагенты, команды, плагин
