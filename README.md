@@ -1,5 +1,9 @@
-- 💿 [Образы Windows](Windows-Images)
-- 🪟 [Настройка Windows](Windows-Setup)
-- 📦 [Программы](Programs)
-- ⚙️ [Конфиги](Configs)
-- 🖼 [Обои](Wallpapers)
+| Раздел | Что внутри |
+|---|---|
+| 💿 [Образы Windows](Windows-Images) | оригинальные ISO с серверов Microsoft |
+| 🪟 [Настройка Windows](Windows-Setup) | активация, драйверы, раскладка, оптимизация |
+| 📦 [Программы](Programs) | подборка программ со ссылками и иконками |
+| ⚙️ [Конфиги](Configs) | терминал, Sublime Text, Assetto Corsa, эквалайзер, агенты |
+| 🖼 [Обои](Wallpapers) | подборка |
+
+Собрано для себя на Windows 10 и 11 — что поставил и оставил.
